@@ -1,0 +1,13 @@
+# API keys and sensitive data
+.env
+*.key
+# Python cache
+_pycache_/
+*.pyc
+*.pyo
+# OS files
+.DS_Store
+Thumbs.db
+# IDE files
+.vscode/
+.idea/

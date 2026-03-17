@@ -1,0 +1,99 @@
+2026-03-14T01:14:01.841931+00:00 Ubuntu gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=120) by (uid=0)
+2026-03-14T01:14:01.879480+00:00 Ubuntu systemd-logind[789]: New session c1 of user gdm.
+2026-03-14T01:14:01.941772+00:00 Ubuntu (systemd): pam_unix(systemd-user:session): session opened for user gdm(uid=120) by gdm(uid=0)
+2026-03-14T01:14:04.677914+00:00 Ubuntu polkitd[752]: Registered Authentication Agent for unix-session:c1 (system bus name :1.38 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+2026-03-14T01:14:13.360064+00:00 Ubuntu gdm-password]: gkr-pam: unable to locate daemon control file
+2026-03-14T01:14:13.360135+00:00 Ubuntu gdm-password]: gkr-pam: stashed password to try later in open session
+2026-03-14T01:14:13.376894+00:00 Ubuntu gdm-password]: pam_unix(gdm-password:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-03-14T01:14:13.410697+00:00 Ubuntu systemd-logind[789]: New session 2 of user vboxuser.
+2026-03-14T01:14:13.441592+00:00 Ubuntu (systemd): pam_unix(systemd-user:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-03-14T01:14:13.750697+00:00 Ubuntu gdm-password]: gkr-pam: unlocked login keyring
+2026-03-14T01:14:14.308122+00:00 Ubuntu gnome-keyring-daemon[1958]: The PKCS#11 component was already initialized
+2026-03-14T01:14:14.308993+00:00 Ubuntu gnome-keyring-daemon[2179]: discover_other_daemon: 1
+2026-03-14T01:14:14.309852+00:00 Ubuntu gnome-keyring-daemon[1958]: The Secret Service was already initialized
+2026-03-14T01:14:14.310749+00:00 Ubuntu gnome-keyring-daemon[2180]: discover_other_daemon: 1
+2026-03-14T01:14:14.320635+00:00 Ubuntu gnome-keyring-daemon[2183]: discover_other_daemon: 1
+2026-03-14T01:14:16.207405+00:00 Ubuntu polkitd[752]: Registered Authentication Agent for unix-session:2 (system bus name :1.75 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+2026-03-14T01:14:17.005505+00:00 Ubuntu gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+2026-03-14T01:14:17.019791+00:00 Ubuntu systemd-logind[789]: Session c1 logged out. Waiting for processes to exit.
+2026-03-14T01:14:17.038949+00:00 Ubuntu polkitd[752]: Unregistered Authentication Agent for unix-session:c1 (system bus name :1.38, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8) (disconnected from bus)
+2026-03-14T01:14:17.042893+00:00 Ubuntu systemd-logind[789]: Removed session c1.
+2026-03-14T01:15:01.192022+00:00 Ubuntu CRON[3040]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T01:15:01.200464+00:00 Ubuntu CRON[3040]: pam_unix(cron:session): session closed for user root
+2026-03-14T01:15:26.529712+00:00 Ubuntu sudo: vboxuser : TTY=pts/0 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/apt update
+2026-03-14T01:15:26.530645+00:00 Ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-03-14T01:15:37.812127+00:00 Ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-03-14T01:16:41.601993+00:00 Ubuntu sudo: vboxuser : TTY=pts/0 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/apt install -y python3 python3-pip python3-venv git
+2026-03-14T01:16:41.602694+00:00 Ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-03-14T01:16:55.929454+00:00 Ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-03-14T01:17:01.221566+00:00 Ubuntu CRON[3922]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T01:17:01.226694+00:00 Ubuntu CRON[3922]: pam_unix(cron:session): session closed for user root
+2026-03-14T01:18:16.334002+00:00 Ubuntu pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-03-14T01:18:16.336250+00:00 Ubuntu pkexec[4997]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-03-14T01:23:37.772808+00:00 Ubuntu sshd[1364]: Received signal 15; terminating.
+2026-03-14T01:24:16.907103+00:00 Ubuntu pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-03-14T01:24:16.911852+00:00 Ubuntu pkexec[7590]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-03-14T01:25:01.238744+00:00 Ubuntu CRON[17454]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T01:25:01.245193+00:00 Ubuntu CRON[17454]: pam_unix(cron:session): session closed for user root
+2026-03-14T01:27:16.533690+00:00 Ubuntu pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-03-14T01:27:16.534674+00:00 Ubuntu pkexec[17492]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-03-14T01:35:01.257841+00:00 Ubuntu CRON[17575]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T01:35:01.265484+00:00 Ubuntu CRON[17575]: pam_unix(cron:session): session closed for user root
+2026-03-14T01:45:01.283272+00:00 Ubuntu CRON[17645]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T01:45:01.292964+00:00 Ubuntu CRON[17645]: pam_unix(cron:session): session closed for user root
+2026-03-14T01:53:20.543490+00:00 Ubuntu dbus-daemon[710]: [system] Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+2026-03-14T01:55:01.311146+00:00 Ubuntu CRON[17752]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T01:55:01.316963+00:00 Ubuntu CRON[17752]: pam_unix(cron:session): session closed for user root
+2026-03-14T05:09:23.876809+00:00 Ubuntu gdm-password]: gkr-pam: unlocked login keyring
+2026-03-14T05:09:38.020660+00:00 Ubuntu systemd-logind[789]: The system will power off now!
+2026-03-14T05:09:38.076298+00:00 Ubuntu systemd-logind[789]: System is powering down.
+2026-03-14T05:09:38.165060+00:00 Ubuntu gdm-password]: pam_unix(gdm-password:session): session closed for user vboxuser
+2026-03-14T18:32:18.600480+00:00 Ubuntu systemd-logind[773]: New seat seat0.
+2026-03-14T18:32:18.600496+00:00 Ubuntu systemd-logind[773]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-03-14T18:32:18.600498+00:00 Ubuntu systemd-logind[773]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-03-14T18:32:18.600501+00:00 Ubuntu systemd-logind[773]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-03-14T18:32:18.611261+00:00 Ubuntu polkitd[729]: Loading rules from directory /etc/polkit-1/rules.d
+2026-03-14T18:32:18.621790+00:00 Ubuntu polkitd[729]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-03-14T18:32:18.682167+00:00 Ubuntu polkitd[729]: Finished loading, compiling and executing 16 rules
+2026-03-14T18:32:18.700204+00:00 Ubuntu polkitd[729]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-03-14T18:32:19.930300+00:00 Ubuntu sshd[1319]: Server listening on 0.0.0.0 port 22.
+2026-03-14T18:32:19.930442+00:00 Ubuntu sshd[1319]: Server listening on :: port 22.
+2026-03-14T18:32:20.175230+00:00 Ubuntu gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=120) by (uid=0)
+2026-03-14T18:32:20.267479+00:00 Ubuntu systemd-logind[773]: New session c1 of user gdm.
+2026-03-14T18:32:20.466589+00:00 Ubuntu (systemd): pam_unix(systemd-user:session): session opened for user gdm(uid=120) by gdm(uid=0)
+2026-03-14T18:32:24.470665+00:00 Ubuntu polkitd[729]: Registered Authentication Agent for unix-session:c1 (system bus name :1.38 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+2026-03-14T18:33:06.519646+00:00 Ubuntu gdm-password]: gkr-pam: unable to locate daemon control file
+2026-03-14T18:33:06.520099+00:00 Ubuntu gdm-password]: gkr-pam: stashed password to try later in open session
+2026-03-14T18:33:06.546515+00:00 Ubuntu gdm-password]: pam_unix(gdm-password:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-03-14T18:33:06.560936+00:00 Ubuntu systemd-logind[773]: New session 2 of user vboxuser.
+2026-03-14T18:33:06.606710+00:00 Ubuntu (systemd): pam_unix(systemd-user:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+2026-03-14T18:33:07.003742+00:00 Ubuntu gdm-password]: gkr-pam: unlocked login keyring
+2026-03-14T18:33:07.591833+00:00 Ubuntu gnome-keyring-daemon[2225]: The PKCS#11 component was already initialized
+2026-03-14T18:33:07.594077+00:00 Ubuntu gnome-keyring-daemon[2454]: discover_other_daemon: 1
+2026-03-14T18:33:07.595099+00:00 Ubuntu gnome-keyring-daemon[2225]: The Secret Service was already initialized
+2026-03-14T18:33:07.596376+00:00 Ubuntu gnome-keyring-daemon[2459]: discover_other_daemon: 1
+2026-03-14T18:33:07.611190+00:00 Ubuntu gnome-keyring-daemon[2462]: discover_other_daemon: 1
+2026-03-14T18:33:09.797834+00:00 Ubuntu polkitd[729]: Registered Authentication Agent for unix-session:2 (system bus name :1.77 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+2026-03-14T18:33:10.672821+00:00 Ubuntu gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+2026-03-14T18:33:10.689525+00:00 Ubuntu polkitd[729]: Unregistered Authentication Agent for unix-session:c1 (system bus name :1.38, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8) (disconnected from bus)
+2026-03-14T18:33:10.697136+00:00 Ubuntu systemd-logind[773]: Session c1 logged out. Waiting for processes to exit.
+2026-03-14T18:33:10.721803+00:00 Ubuntu systemd-logind[773]: Removed session c1.
+2026-03-14T18:33:21.072901+00:00 Ubuntu (sd-pam): pam_unix(systemd-user:session): session closed for user gdm
+2026-03-14T18:34:11.905876+00:00 Ubuntu pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-03-14T18:34:11.908545+00:00 Ubuntu pkexec[3346]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-03-14T18:35:01.049160+00:00 Ubuntu CRON[4629]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T18:35:01.056365+00:00 Ubuntu CRON[4629]: pam_unix(cron:session): session closed for user root
+2026-03-14T18:45:01.084254+00:00 Ubuntu CRON[5464]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T18:45:01.102910+00:00 Ubuntu CRON[5464]: pam_unix(cron:session): session closed for user root
+2026-03-14T18:46:57.207467+00:00 Ubuntu sudo: vboxuser : TTY=pts/0 ; PWD=/home/vboxuser/python-security-toolkit ; USER=root ; COMMAND=/usr/bin/apt install python3-venv -y
+2026-03-14T18:46:57.227655+00:00 Ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-03-14T18:46:58.077943+00:00 Ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-03-14T18:55:01.129687+00:00 Ubuntu CRON[5692]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T18:55:01.143938+00:00 Ubuntu CRON[5692]: pam_unix(cron:session): session closed for user root
+2026-03-14T19:01:10.326902+00:00 Ubuntu pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-03-14T19:01:10.330942+00:00 Ubuntu pkexec[5760]: vboxuser: Executing command [USER=root] [TTY=unknown] [CWD=/home/vboxuser] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-03-14T19:02:23.468161+00:00 Ubuntu sudo: vboxuser : TTY=pts/0 ; PWD=/home/vboxuser/python-security-toolkit ; USER=root ; COMMAND=/usr/bin/python3 log_parser.py /var/log/auth.log
+2026-03-14T19:02:23.483818+00:00 Ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+2026-03-14T19:02:23.519780+00:00 Ubuntu sudo: pam_unix(sudo:session): session closed for user root
+2026-03-14T19:03:45.861866+00:00 Ubuntu sudo: vboxuser : TTY=pts/0 ; PWD=/home/vboxuser/python-security-toolkit ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /home/vboxuser/python-security-toolkit/sample_data/
+2026-03-14T19:03:45.862795+00:00 Ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)

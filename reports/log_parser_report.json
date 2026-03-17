@@ -1,0 +1,114 @@
+{
+  "analysis_timestamp": "2026-03-17T00:41:18.538146",
+  "total_events_parsed": 27,
+  "event_breakdown": {
+    "failed_logins": 19,
+    "successful_logins": 4,
+    "invalid_user_attempts": 2,
+    "sudo_failures": 1,
+    "connection_closures": 1
+  },
+  "unique_source_ips": 7,
+  "anomalies_detected": 8,
+  "severity_breakdown": {
+    "MEDIUM": 4,
+    "HIGH": 1,
+    "CRITICAL": 2,
+    "LOW": 1
+  },
+  "anomalies": [
+    {
+      "type": "BRUTE_FORCE_ATTEMPT",
+      "severity": "MEDIUM",
+      "source_ip": "192.168.1.100",
+      "failed_count": 5,
+      "targeted_usernames": [
+        "admin"
+      ],
+      "first_seen": "Jan 15 08:23:01",
+      "last_seen": "Jan 15 08:23:18",
+      "description": "IP 192.168.1.100 had 5 failed login attempts targeting user(s): admin. This exceeds the threshold of 3 and indicates a possible brute force attack.",
+      "recommendation": "1. Verify if this IP is known/authorized.\n2. Check if any successful login followed the failures.\n3. Consider blocking this IP at the firewall.\n4. Review targeted accounts for compromise indicators."
+    },
+    {
+      "type": "BRUTE_FORCE_ATTEMPT",
+      "severity": "MEDIUM",
+      "source_ip": "10.0.0.50",
+      "failed_count": 4,
+      "targeted_usernames": [
+        "guest",
+        "root",
+        "oracle",
+        "test"
+      ],
+      "first_seen": "Jan 15 09:01:33",
+      "last_seen": "Jan 15 09:01:39",
+      "description": "IP 10.0.0.50 had 4 failed login attempts targeting user(s): guest, root, oracle, test. This exceeds the threshold of 3 and indicates a possible brute force attack.",
+      "recommendation": "1. Verify if this IP is known/authorized.\n2. Check if any successful login followed the failures.\n3. Consider blocking this IP at the firewall.\n4. Review targeted accounts for compromise indicators."
+    },
+    {
+      "type": "BRUTE_FORCE_ATTEMPT",
+      "severity": "HIGH",
+      "source_ip": "203.0.113.42",
+      "failed_count": 7,
+      "targeted_usernames": [
+        "root"
+      ],
+      "first_seen": "Jan 15 11:30:22",
+      "last_seen": "Jan 15 11:30:40",
+      "description": "IP 203.0.113.42 had 7 failed login attempts targeting user(s): root. This exceeds the threshold of 3 and indicates a possible brute force attack.",
+      "recommendation": "1. Verify if this IP is known/authorized.\n2. Check if any successful login followed the failures.\n3. Consider blocking this IP at the firewall.\n4. Review targeted accounts for compromise indicators."
+    },
+    {
+      "type": "BRUTE_FORCE_ATTEMPT",
+      "severity": "MEDIUM",
+      "source_ip": "198.51.100.77",
+      "failed_count": 3,
+      "targeted_usernames": [
+        "admin"
+      ],
+      "first_seen": "Jan 15 15:45:00",
+      "last_seen": "Jan 15 15:45:06",
+      "description": "IP 198.51.100.77 had 3 failed login attempts targeting user(s): admin. This exceeds the threshold of 3 and indicates a possible brute force attack.",
+      "recommendation": "1. Verify if this IP is known/authorized.\n2. Check if any successful login followed the failures.\n3. Consider blocking this IP at the firewall.\n4. Review targeted accounts for compromise indicators."
+    },
+    {
+      "type": "SUCCESSFUL_LOGIN_AFTER_FAILURES",
+      "severity": "CRITICAL",
+      "source_ip": "192.168.1.100",
+      "failed_count": 5,
+      "successful_user": "admin",
+      "description": "CRITICAL: IP 192.168.1.100 successfully logged in as 'admin' AFTER 5 failed attempts. This pattern strongly indicates a successful brute force attack.",
+      "recommendation": "1. IMMEDIATE: Verify if this login was authorized.\n2. Check what actions were performed after login.\n3. Force password reset for the compromised account.\n4. Review system for persistence mechanisms.\n5. Escalate to Tier 2 if unauthorized."
+    },
+    {
+      "type": "SUCCESSFUL_LOGIN_AFTER_FAILURES",
+      "severity": "CRITICAL",
+      "source_ip": "198.51.100.77",
+      "failed_count": 3,
+      "successful_user": "admin",
+      "description": "CRITICAL: IP 198.51.100.77 successfully logged in as 'admin' AFTER 3 failed attempts. This pattern strongly indicates a successful brute force attack.",
+      "recommendation": "1. IMMEDIATE: Verify if this login was authorized.\n2. Check what actions were performed after login.\n3. Force password reset for the compromised account.\n4. Review system for persistence mechanisms.\n5. Escalate to Tier 2 if unauthorized."
+    },
+    {
+      "type": "USER_ENUMERATION",
+      "severity": "MEDIUM",
+      "source_ip": "10.0.0.50",
+      "attempted_usernames": [
+        "oracle",
+        "test"
+      ],
+      "attempt_count": 2,
+      "description": "IP 10.0.0.50 attempted to connect with 2 different invalid usernames: oracle, test. This suggests user enumeration / credential stuffing.",
+      "recommendation": "1. Block the source IP at the firewall.\n2. Review if any valid usernames were attempted.\n3. Check threat intelligence feeds for this IP.\n4. Consider implementing fail2ban or rate limiting."
+    },
+    {
+      "type": "SUDO_AUTH_FAILURE",
+      "severity": "LOW",
+      "username": "janaki",
+      "timestamp": "Jan 15 12:00:00",
+      "description": "User 'janaki' had a sudo authentication failure at Jan 15 12:00:00. Isolated sudo failures may be accidental, but patterns should be monitored.",
+      "recommendation": "1. Verify with the user if this was intentional.\n2. Check if the user should have sudo access.\n3. Monitor for repeated sudo failures (privilege escalation attempt)."
+    }
+  ]
+}

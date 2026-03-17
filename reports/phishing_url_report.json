@@ -1,0 +1,304 @@
+{
+  "analysis_timestamp": "2026-03-17T00:43:39.322448",
+  "total_urls_analyzed": 10,
+  "risk_summary": {
+    "MEDIUM": 3,
+    "LOW": 3,
+    "HIGH": 1,
+    "CRITICAL": 2,
+    "CLEAN": 1
+  },
+  "results": [
+    {
+      "url": "https://paypa1-security-verify.com/login/update?id=abc123&session=xyz",
+      "analyzed_at": "2026-03-17T00:43:39.320808",
+      "findings": [
+        {
+          "indicator": "TYPOSQUATTING",
+          "severity": "HIGH",
+          "detail": "Possible typosquatting: 'paypal' with 'l' replaced by '1'. Domain: paypa1-security-verify.com"
+        },
+        {
+          "indicator": "SUSPICIOUS_KEYWORDS",
+          "severity": "MEDIUM",
+          "detail": "URL contains suspicious keyword(s): login, verify, update, security. These are commonly used in phishing URLs."
+        }
+      ],
+      "risk_score": 40,
+      "risk_level": "MEDIUM",
+      "parsed": {
+        "scheme": "https",
+        "domain": "paypa1-security-verify.com",
+        "path": "/login/update",
+        "query": "id=abc123&session=xyz",
+        "port": null
+      },
+      "total_indicators": 2
+    },
+    {
+      "url": "https://www.google.com/search?q=cybersecurity",
+      "analyzed_at": "2026-03-17T00:43:39.321476",
+      "findings": [
+        {
+          "indicator": "SUSPICIOUS_KEYWORDS",
+          "severity": "LOW",
+          "detail": "URL contains suspicious keyword(s): security. These are commonly used in phishing URLs."
+        }
+      ],
+      "risk_score": 5,
+      "risk_level": "LOW",
+      "parsed": {
+        "scheme": "https",
+        "domain": "www.google.com",
+        "path": "/search",
+        "query": "q=cybersecurity",
+        "port": null
+      },
+      "total_indicators": 1
+    },
+    {
+      "url": "http://192.168.1.50/admin/login.php",
+      "analyzed_at": "2026-03-17T00:43:39.321678",
+      "findings": [
+        {
+          "indicator": "NO_HTTPS",
+          "severity": "MEDIUM",
+          "detail": "URL uses HTTP instead of HTTPS. Legitimate login pages always use HTTPS."
+        },
+        {
+          "indicator": "IP_ADDRESS_URL",
+          "severity": "HIGH",
+          "detail": "URL uses an IP address (192.168.1.50) instead of a domain name. Legitimate services use domain names."
+        },
+        {
+          "indicator": "EXCESSIVE_SUBDOMAINS",
+          "severity": "MEDIUM",
+          "detail": "URL has 4 domain levels. Phishing often uses subdomains to mimic legitimate sites (e.g., paypal.evil.com)."
+        },
+        {
+          "indicator": "SUSPICIOUS_KEYWORDS",
+          "severity": "LOW",
+          "detail": "URL contains suspicious keyword(s): login. These are commonly used in phishing URLs."
+        }
+      ],
+      "risk_score": 55,
+      "risk_level": "HIGH",
+      "parsed": {
+        "scheme": "http",
+        "domain": "192.168.1.50",
+        "path": "/admin/login.php",
+        "query": "",
+        "port": null
+      },
+      "total_indicators": 4
+    },
+    {
+      "url": "https://microsfot-office365.tk/signin/authenticate.html",
+      "analyzed_at": "2026-03-17T00:43:39.321753",
+      "findings": [
+        {
+          "indicator": "SUSPICIOUS_TLD",
+          "severity": "MEDIUM",
+          "detail": "Domain uses suspicious TLD '.tk' commonly associated with phishing."
+        },
+        {
+          "indicator": "TYPOSQUATTING",
+          "severity": "HIGH",
+          "detail": "Possible typosquatting: 'office' with last char removed. Domain: microsfot-office365.tk"
+        },
+        {
+          "indicator": "SUSPICIOUS_KEYWORDS",
+          "severity": "MEDIUM",
+          "detail": "URL contains suspicious keyword(s): signin, authenticate. These are commonly used in phishing URLs."
+        }
+      ],
+      "risk_score": 45,
+      "risk_level": "MEDIUM",
+      "parsed": {
+        "scheme": "https",
+        "domain": "microsfot-office365.tk",
+        "path": "/signin/authenticate.html",
+        "query": "",
+        "port": null
+      },
+      "total_indicators": 3
+    },
+    {
+      "url": "https://bit.ly/3xFake",
+      "analyzed_at": "2026-03-17T00:43:39.321831",
+      "findings": [
+        {
+          "indicator": "URL_SHORTENER",
+          "severity": "MEDIUM",
+          "detail": "URL uses shortener service 'bit.ly'. Shortened URLs hide the true destination and are often used in phishing."
+        }
+      ],
+      "risk_score": 20,
+      "risk_level": "LOW",
+      "parsed": {
+        "scheme": "https",
+        "domain": "bit.ly",
+        "path": "/3xFake",
+        "query": "",
+        "port": null
+      },
+      "total_indicators": 1
+    },
+    {
+      "url": "https://amazon.com.suspicious-domain.xyz/account/verify",
+      "analyzed_at": "2026-03-17T00:43:39.321894",
+      "findings": [
+        {
+          "indicator": "SUSPICIOUS_TLD",
+          "severity": "MEDIUM",
+          "detail": "Domain uses suspicious TLD '.xyz' commonly associated with phishing."
+        },
+        {
+          "indicator": "EXCESSIVE_SUBDOMAINS",
+          "severity": "MEDIUM",
+          "detail": "URL has 4 domain levels. Phishing often uses subdomains to mimic legitimate sites (e.g., paypal.evil.com)."
+        },
+        {
+          "indicator": "BRAND_IMPERSONATION",
+          "severity": "HIGH",
+          "detail": "Domain contains 'amazon' but is not a legitimate amazon domain.",
+          "legitimate_domains": [
+            "amazon.com",
+            "aws.amazon.com"
+          ]
+        },
+        {
+          "indicator": "TYPOSQUATTING",
+          "severity": "HIGH",
+          "detail": "Possible typosquatting: 'amazon' with last char removed. Domain: amazon.com.suspicious-domain.xyz"
+        },
+        {
+          "indicator": "SUSPICIOUS_KEYWORDS",
+          "severity": "MEDIUM",
+          "detail": "URL contains suspicious keyword(s): verify, account. These are commonly used in phishing URLs."
+        }
+      ],
+      "risk_score": 75,
+      "risk_level": "CRITICAL",
+      "parsed": {
+        "scheme": "https",
+        "domain": "amazon.com.suspicious-domain.xyz",
+        "path": "/account/verify",
+        "query": "",
+        "port": null
+      },
+      "total_indicators": 5
+    },
+    {
+      "url": "https://www.linkedin.com/in/janaki-cybersecurity",
+      "analyzed_at": "2026-03-17T00:43:39.321980",
+      "findings": [
+        {
+          "indicator": "SUSPICIOUS_KEYWORDS",
+          "severity": "LOW",
+          "detail": "URL contains suspicious keyword(s): security. These are commonly used in phishing URLs."
+        }
+      ],
+      "risk_score": 5,
+      "risk_level": "LOW",
+      "parsed": {
+        "scheme": "https",
+        "domain": "www.linkedin.com",
+        "path": "/in/janaki-cybersecurity",
+        "query": "",
+        "port": null
+      },
+      "total_indicators": 1
+    },
+    {
+      "url": "http://xn--pypal-4ve.com/login",
+      "analyzed_at": "2026-03-17T00:43:39.322046",
+      "findings": [
+        {
+          "indicator": "NO_HTTPS",
+          "severity": "MEDIUM",
+          "detail": "URL uses HTTP instead of HTTPS. Legitimate login pages always use HTTPS."
+        },
+        {
+          "indicator": "SUSPICIOUS_KEYWORDS",
+          "severity": "LOW",
+          "detail": "URL contains suspicious keyword(s): login. These are commonly used in phishing URLs."
+        },
+        {
+          "indicator": "PUNYCODE_DOMAIN",
+          "severity": "HIGH",
+          "detail": "Domain uses Punycode encoding (xn--), which may indicate an IDN homograph attack using lookalike Unicode characters."
+        }
+      ],
+      "risk_score": 45,
+      "risk_level": "MEDIUM",
+      "parsed": {
+        "scheme": "http",
+        "domain": "xn--pypal-4ve.com",
+        "path": "/login",
+        "query": "",
+        "port": null
+      },
+      "total_indicators": 3
+    },
+    {
+      "url": "https://secure-bankofamerica.com.evil-site.club/login",
+      "analyzed_at": "2026-03-17T00:43:39.322110",
+      "findings": [
+        {
+          "indicator": "SUSPICIOUS_TLD",
+          "severity": "MEDIUM",
+          "detail": "Domain uses suspicious TLD '.club' commonly associated with phishing."
+        },
+        {
+          "indicator": "EXCESSIVE_SUBDOMAINS",
+          "severity": "MEDIUM",
+          "detail": "URL has 4 domain levels. Phishing often uses subdomains to mimic legitimate sites (e.g., paypal.evil.com)."
+        },
+        {
+          "indicator": "BRAND_IMPERSONATION",
+          "severity": "HIGH",
+          "detail": "Domain contains 'bankofamerica' but is not a legitimate bankofamerica domain.",
+          "legitimate_domains": [
+            "bankofamerica.com"
+          ]
+        },
+        {
+          "indicator": "TYPOSQUATTING",
+          "severity": "HIGH",
+          "detail": "Possible typosquatting: 'bankofamerica' with last char removed. Domain: secure-bankofamerica.com.evil-site.club"
+        },
+        {
+          "indicator": "SUSPICIOUS_KEYWORDS",
+          "severity": "MEDIUM",
+          "detail": "URL contains suspicious keyword(s): login, secure. These are commonly used in phishing URLs."
+        }
+      ],
+      "risk_score": 75,
+      "risk_level": "CRITICAL",
+      "parsed": {
+        "scheme": "https",
+        "domain": "secure-bankofamerica.com.evil-site.club",
+        "path": "/login",
+        "query": "",
+        "port": null
+      },
+      "total_indicators": 5
+    },
+    {
+      "url": "https://docs.google.com/document/d/1abc123/edit",
+      "analyzed_at": "2026-03-17T00:43:39.322287",
+      "findings": [],
+      "risk_score": 0,
+      "risk_level": "CLEAN",
+      "parsed": {
+        "scheme": "https",
+        "domain": "docs.google.com",
+        "path": "/document/d/1abc123/edit",
+        "query": "",
+        "port": null
+      },
+      "total_indicators": 0
+    }
+  ]
+}

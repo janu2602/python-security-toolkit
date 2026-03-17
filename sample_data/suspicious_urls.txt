@@ -1,0 +1,4 @@
+https://paypal.com/signin
+https://www.google.com
+http://192.168.1.1/admin
+https://amazon-deals.xyz/verify-account

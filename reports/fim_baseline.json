@@ -1,0 +1,52 @@
+{
+  "created_at": "2026-03-17T00:42:13.041862",
+  "directory": "/tmp/fim_demo_k5pe0zt7",
+  "hash_algorithm": "sha256",
+  "total_files": 6,
+  "skipped_files": 0,
+  "scan_errors": 0,
+  "files": {
+    "home/janaki/.bashrc": {
+      "hash": "4522dd02d1eb5ed1f0b2e7b9f9f1a6114a39b6314455d8f170e8f3806ad2d6d9",
+      "size_bytes": 61,
+      "permissions": "664",
+      "modified_time": "2026-03-17T00:42:13.041504",
+      "owner_uid": 1000
+    },
+    "scripts/backup.sh": {
+      "hash": "43d033487e9d3be02e2a51c6c6c49c9178f9d11ef57e180f6a16c9b0b236ba08",
+      "size_bytes": 47,
+      "permissions": "664",
+      "modified_time": "2026-03-17T00:42:13.041593",
+      "owner_uid": 1000
+    },
+    "etc/crontab": {
+      "hash": "b92cfef0da18fece5435c11ea0b81f1d6e563a03a3112984ebbc9cca169fbf89",
+      "size_bytes": 51,
+      "permissions": "664",
+      "modified_time": "2026-03-17T00:42:13.041418",
+      "owner_uid": 1000
+    },
+    "etc/passwd": {
+      "hash": "34033667e292e3a69f5592acec2f03caa5a4b39279582bef8b3a57f1ae7b8445",
+      "size_bytes": 75,
+      "permissions": "664",
+      "modified_time": "2026-03-17T00:42:13.041330",
+      "owner_uid": 1000
+    },
+    "etc/ssh/sshd_config": {
+      "hash": "24d909938796ad320bfb7be38cc65b4700dfe05485ba8ecaec62b8b61e75ed19",
+      "size_bytes": 69,
+      "permissions": "664",
+      "modified_time": "2026-03-17T00:42:13.041376",
+      "owner_uid": 1000
+    },
+    "var/log/app.conf": {
+      "hash": "f88c8f2ad0bdb46534abaedf981a6d3702de1812061ee5a1cfd80479249b809a",
+      "size_bytes": 44,
+      "permissions": "664",
+      "modified_time": "2026-03-17T00:42:13.041560",
+      "owner_uid": 1000
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "check_timestamp": "2026-03-17T00:43:00.481170",
+  "mode": "demo",
+  "total_ips_checked": 5,
+  "results": [
+    {
+      "risk_score": 95,
+      "risk_level": "CRITICAL",
+      "country": "Unknown (Documentation range)",
+      "isp": "RFC 5737 Test Network",
+      "reports": 847,
+      "last_reported": "2026-01-15",
+      "categories": [
+        "Brute Force",
+        "SSH Scanning",
+        "Botnet C2"
+      ],
+      "virustotal_detections": 24,
+      "virustotal_total_engines": 30,
+      "whois_org": "IANA Special Purpose",
+      "notes": "Multiple threat feeds flag this IP for SSH brute force campaigns.",
+      "source": "demo_database",
+      "ip": "203.0.113.42"
+    },
+    {
+      "risk_score": 72,
+      "risk_level": "HIGH",
+      "country": "Unknown (Documentation range)",
+      "isp": "RFC 5737 Test Network",
+      "reports": 213,
+      "last_reported": "2026-01-10",
+      "categories": [
+        "Port Scanning",
+        "Web Scraping"
+      ],
+      "virustotal_detections": 8,
+      "virustotal_total_engines": 30,
+      "whois_org": "IANA Special Purpose",
+      "notes": "Associated with reconnaissance and port scanning activity.",
+      "source": "demo_database",
+      "ip": "198.51.100.77"
+    },
+    {
+      "risk_score": 0,
+      "risk_level": "CLEAN",
+      "country": "Private Network",
+      "isp": "Internal / RFC 1918",
+      "reports": 0,
+      "last_reported": "N/A",
+      "categories": [],
+      "virustotal_detections": 0,
+      "virustotal_total_engines": 0,
+      "whois_org": "Private Network",
+      "notes": "RFC 1918 private IP \u2014 not routable on the public internet. If flagged in external logs, this may indicate spoofing or misconfiguration.",
+      "source": "demo_database",
+      "ip": "10.0.0.50"
+    },
+    {
+      "risk_score": 0,
+      "risk_level": "INTERNAL",
+      "country": "Private Network",
+      "isp": "Internal / RFC 1918",
+      "reports": 0,
+      "last_reported": "N/A",
+      "categories": [],
+      "virustotal_detections": 0,
+      "virustotal_total_engines": 0,
+      "whois_org": "Private Network",
+      "notes": "RFC 1918 private IP. Review internal systems using this address.",
+      "source": "demo_database",
+      "ip": "192.168.1.100"
+    },
+    {
+      "risk_score": 0,
+      "risk_level": "CLEAN",
+      "country": "United States",
+      "isp": "Google LLC",
+      "reports": 2,
+      "last_reported": "2025-12-20",
+      "categories": [],
+      "virustotal_detections": 0,
+      "virustotal_total_engines": 30,
+      "whois_org": "Google LLC",
+      "notes": "Google Public DNS \u2014 well-known trusted service. Minimal abuse reports are likely false positives.",
+      "source": "demo_database",
+      "ip": "8.8.8.8"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "check_timestamp": "2026-03-17T00:42:13.043301",
+  "baseline_timestamp": "2026-03-17T00:42:13.041862",
+  "directory": "/tmp/fim_demo_k5pe0zt7",
+  "total_files_checked": 6,
+  "total_changes_detected": 5,
+  "severity": "CRITICAL",
+  "changes": {
+    "modified": [
+      {
+        "file": "etc/passwd",
+        "old_hash": "34033667e292e3a69f5592acec2f03caa5a4b39279582bef8b3a57f1ae7b8445",
+        "new_hash": "db41c5ecf5dc556700f6b9fd9cb53c19434a4bf9fb589f581e4d6a60d1a50043",
+        "old_size": 75,
+        "new_size": 107,
+        "old_modified": "2026-03-17T00:42:13.041330",
+        "new_modified": "2026-03-17T00:42:13.042119"
+      },
+      {
+        "file": "etc/ssh/sshd_config",
+        "old_hash": "24d909938796ad320bfb7be38cc65b4700dfe05485ba8ecaec62b8b61e75ed19",
+        "new_hash": "1bf1cf5f4269470f2d3b835d33b69d4b3f173f40099bdb8ebbd022d72c21731e",
+        "old_size": 69,
+        "new_size": 70,
+        "old_modified": "2026-03-17T00:42:13.041376",
+        "new_modified": "2026-03-17T00:42:13.042630"
+      }
+    ],
+    "added": [
+      {
+        "file": "scripts/reverse_shell.sh",
+        "hash": "2478b1bcd47fa42a7745c678f85d3a3d7d876e766820e34599f67c9fb105fa12",
+        "size": 89,
+        "modified": "2026-03-17T00:42:13.042997"
+      }
+    ],
+    "deleted": [
+      {
+        "file": "etc/crontab",
+        "last_known_hash": "b92cfef0da18fece5435c11ea0b81f1d6e563a03a3112984ebbc9cca169fbf89",
+        "last_known_size": 51
+      }
+    ],
+    "permission_changed": [
+      {
+        "file": "scripts/backup.sh",
+        "old_permissions": "664",
+        "new_permissions": "777"
+      }
+    ]
+  }
+}
